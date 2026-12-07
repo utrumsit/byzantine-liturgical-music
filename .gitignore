@@ -1,0 +1,23 @@
+# Editor backups / autosaves / OS junk
+*~
+\#*\#
+.#*
+*.swp
+.DS_Store
+
+# Build output (make writes here); engraved PDFs in pdf/ are committed
+build/
+
+# LilyPond / LaTeX temporaries and in-place renders
+*.aux
+*.log
+*.midi
+*.mid
+*.MID
+*.ps
+*.ogg
+*.svg
+*.dvi
+lily-*.eps
+lily-*.ly
+lily-*.txt
